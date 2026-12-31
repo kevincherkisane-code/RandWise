@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">RandWise</string>
+    <string name="cd_open_menu">Open navigation menu</string>
+    <string name="cd_app_logo">RandWise logo</string>
+    <string name="cd_hero_illustration">Private budgeting illustration showing statements turning into charts</string>
+    <string name="cd_upload_pdf">Import bank statement PDF</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_undo">Undo last change</string>
+    <string name="cd_search">Search transactions</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_toggle_visibility">Toggle key visibility</string>
+    <string name="cd_flip_type">Flip debit and credit</string>
+    <string name="cd_toggle_dark_mode">Toggle dark mode</string>
+    <string name="ai_privacy_notice">Nothing is sent off this device unless you enable the AI Assistant and send a message. Only a compact financial summary and the last 10 exchanges are shared with Anthropic using your own API key.</string>
+</resources>

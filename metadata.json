@@ -1,0 +1,6 @@
+{
+  "name": "RandWise",
+  "description": "Private, local-first South African personal budgeting app. Import bank statement PDFs on-device to track spending, budgets, net worth, goals, forecasts, and financial audits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
